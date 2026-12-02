@@ -2,7 +2,7 @@
 
 A ship gate for AI-translated Xcode String Catalogs. A coding agent can translate your app from one prompt now. This library fails CI unless an approval on record, from a named reviewer, matches the exact source and translation that ship.
 
-Article: (added after publish)
+Article: [Your Coding Agent Can Translate Your iOS App Now. Don't Let It Approve Its Own Hindi.](https://medium.com/@er.rajatlakhina/your-coding-agent-can-translate-your-ios-app-now-dont-let-it-approve-its-own-hindi-cfc0fa21e12f)
 
 ![The demo app on the iOS Simulator: "Blocked: 11 issues", Hindi 10, German 0, key-level 1, 1 warning, with Hindi findings for an unapproved machine translation, a glossary break and an approval that went stale.](Demo/Screenshots/gate.png)
 
@@ -170,7 +170,7 @@ On an existing app, start with a ledger file containing `{ "records" : [] }` and
 - Clean `swift build -Xswiftc -warnings-as-errors` (after `rm -rf .build`) and `swift test`: 52 tests in 7 suites passed, Xcode 27.2, Swift 6.4.2, macOS.
 - The "Use it on your app" test above compiles against this package (checked as a disabled test; its paths are placeholders).
 - Demo built and run on a fresh iPhone 18 Pro Simulator (iOS 27.2) with `Scripts/simulator-screenshots.sh`; the app was still running after both launches; both screenshots above come from that run.
-- CI: (added after push)
+- CI: [run 46861473493](https://github.com/rajatslakhina/ai-localization-gate-article-demo/actions/runs/46861473493) passed both jobs at 54ab75b on GitHub's macos-26 image (Xcode 26.6, Swift 6.3.3): `swift build -Xswiftc -warnings-as-errors` and `swift test` (52 tests in 7 suites), and the demo built and ran both screens on a fresh Simulator device. Later commits add only the article images in `docs/` and this README text.
 
 ## Sources
 
